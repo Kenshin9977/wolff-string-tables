@@ -1,0 +1,86 @@
+{
+ "format": "wolff-string-tables",
+ "version": 1,
+ "tables": {
+  "bo6": [
+   {
+    "game": "Black Ops 6",
+    "exe": "cod24-cod.exe",
+    "size": 409790960,
+    "pe_timestamp": 1783954360,
+    "file": "bo6/6a54fbb8.txt",
+    "sha256": "b3d06b2af85e351eb9a3d7251cf3ce1596192de8d72da9349b5c4e932855d1ac"
+   }
+  ],
+  "bo6sp": [
+   {
+    "game": "Black Ops 6 (campaign)",
+    "exe": "sp24/sp24-cod.exe",
+    "size": 400415216,
+    "pe_timestamp": 1781887896,
+    "file": "bo6sp/6a357398.txt",
+    "sha256": "fe3d6c529a087e835bc549c63a1123bde3f2b6f92fb44105ac3394b37efff59d"
+   }
+  ],
+  "bo7": [
+   {
+    "game": "Black Ops 7",
+    "exe": "cod25/cod25-cod.exe",
+    "size": 492837872,
+    "pe_timestamp": 1792746080,
+    "file": "bo7/6adb2260.txt",
+    "sha256": "e6df0fec426541e2ccf1cc0c8741b89a330da077aa038991a81f0f5780d7a08d"
+   }
+  ],
+  "iw8": [
+   {
+    "game": "Modern Warfare (2019)",
+    "exe": "ModernWarfare.exe",
+    "size": 326334960,
+    "pe_timestamp": 1776100781,
+    "file": "iw8/69dd25ad.txt",
+    "sha256": "098519af21e152944e6fe285704f7f9e75ae1330a79030083ec7e190153da51c"
+   }
+  ],
+  "mwiii": [
+   {
+    "game": "Modern Warfare III",
+    "exe": "cod23-cod.exe",
+    "size": 436686832,
+    "pe_timestamp": 1788250263,
+    "file": "mwiii/6a968897.txt",
+    "sha256": "e062779be8fb081edac93ea37bb7beef1acc5c49cb7df477e7abc6029c1deb55"
+   }
+  ],
+  "mwiii_sp": [
+   {
+    "game": "Modern Warfare III (campaign)",
+    "exe": "sp23/sp23-cod.exe",
+    "size": 329836024,
+    "pe_timestamp": 1751952877,
+    "file": "mwiii_sp/686caded.txt",
+    "sha256": "f4bb55c220cf391ff77ed0e72d06174ad8bea866015eb92656a4b62fa9dc5f76"
+   }
+  ],
+  "t9": [
+   {
+    "game": "Black Ops Cold War",
+    "exe": "BlackOpsColdWar.exe",
+    "size": 321577456,
+    "pe_timestamp": 1778629159,
+    "file": "t9/6a03ba27.txt",
+    "sha256": "533edd9022677abefd89748b6c30eccb5cb22e91ea535bb75097816e24e38d49"
+   }
+  ],
+  "s4": [
+   {
+    "game": "Vanguard",
+    "exe": "Vanguard.exe",
+    "size": 317017072,
+    "pe_timestamp": 1787140053,
+    "file": "s4/6a8597d5.txt",
+    "sha256": "9981d5565fb29d1246a938cd3c6d5ac3114f9141344f12df00ca613d29ac0df7"
+   }
+  ]
+ }
+}

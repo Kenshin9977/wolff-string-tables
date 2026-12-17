@@ -89,6 +89,16 @@
     "file": "s4/6a8597d5.txt",
     "sha256": "9981d5565fb29d1246a938cd3c6d5ac3114f9141344f12df00ca613d29ac0df7"
    }
+  ],
+  "iw9_sp": [
+   {
+    "game": "Modern Warfare II (campaign)",
+    "exe": "sp22/sp22-cod.exe",
+    "size": 311853552,
+    "pe_timestamp": 1751955040,
+    "file": "iw9_sp/686cb660.txt",
+    "sha256": "4adfdf39210525bea2f75395a97e555989fe158aa899ef1a61cac7b50cc03c1c"
+   }
   ]
  }
 }

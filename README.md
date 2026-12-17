@@ -1,7 +1,7 @@
 # wolff-string-tables
 
 Data tables for [Wolff](https://github.com/Kenshin9977/wolff), the fast-file reader: the string
-cipher tables of some Call of Duty builds (Modern Warfare 2019, Black Ops Cold War, Vanguard,
+cipher tables of some Call of Duty builds (Modern Warfare 2019, Black Ops Cold War, Vanguard, Modern Warfare II (campaign),
 Modern Warfare III, Black Ops 6, Black Ops 7). A zone of these games stores most of its texts
 (names, localized strings) encrypted; a table here says, for one build of the game, how each byte
 of such a text reads back, so that a tool can show the texts of a game you own and have installed.

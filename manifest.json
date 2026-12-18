@@ -48,6 +48,14 @@
     "pe_timestamp": 1776100781,
     "file": "iw8/69dd25ad.txt",
     "sha256": "098519af21e152944e6fe285704f7f9e75ae1330a79030083ec7e190153da51c"
+   },
+   {
+    "game": "Modern Warfare (2019)",
+    "exe": "ModernWarfare.exe",
+    "size": 320283120,
+    "pe_timestamp": 1776107598,
+    "file": "iw8/69dd25ad.txt",
+    "sha256": "098519af21e152944e6fe285704f7f9e75ae1330a79030083ec7e190153da51c"
    }
   ],
   "mwiii": [
